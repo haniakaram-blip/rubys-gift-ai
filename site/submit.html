@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Submit your artwork to Ruby's Gift — Join our community of over 100 local Charlotte artists and showcase your handcrafted creations.">
+  <title>Submit Your Art | Ruby's Gift — Local Art & Gifts</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo"><span class="nav__logo-text">Ruby's Gift</span><span class="nav__logo-tagline">Local Art & Gifts</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--dropdown">
+            <a href="#" class="nav__link">Shop <svg class="nav__arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="houseware.html" class="nav__dropdown-link">Houseware</a>
+              <a href="art-paintings.html" class="nav__dropdown-link">Art & Paintings</a>
+              <a href="jewelry.html" class="nav__dropdown-link">Jewelry</a>
+              <a href="pottery-ceramics.html" class="nav__dropdown-link">Pottery & Ceramics</a>
+              <a href="knick-knacks.html" class="nav__dropdown-link">Knick Knacks & Gifts</a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="artists.html" class="nav__link">Artists</a></li>
+          <li class="nav__item"><a href="submit.html" class="nav__link">Submit Your Art</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">Our Story</a></li>
+        </ul>
+        <div class="nav__cta"><a href="https://rubysgiftandart.com" target="_blank" class="btn btn--primary">Shop Online</a></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="page-header__label label">Join Our Community</span>
+      <h1 class="page-header__title display-lg">Submit Your Art</h1>
+      <p class="page-header__description body-md">We're always looking for talented local artists to join the Ruby's Gift family. Share your work with our community.</p>
+    </div>
+  </header>
+
+  <!-- Guidelines Section -->
+  <section class="section" style="padding-top: var(--space-2xl);">
+    <div class="container container--narrow">
+      <div class="submission-guidelines animate-on-scroll">
+        <h2 class="heading-lg mb-xl text-center">What We're Looking For</h2>
+        
+        <div class="guidelines-grid">
+          <div class="guideline-item">
+            <div class="guideline-item__icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="16" cy="16" r="12"/>
+                <path d="M16 10v6l4 2"/>
+              </svg>
+            </div>
+            <h3 class="guideline-item__title heading-md">Handcrafted Quality</h3>
+            <p class="guideline-item__text body-sm">All items must be handmade by you. We celebrate the unique character of artisan goods.</p>
+          </div>
+          
+          <div class="guideline-item">
+            <div class="guideline-item__icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 4l4 8 9 1-6.5 6.5L24 28l-8-4-8 4 1.5-8.5L3 13l9-1z"/>
+              </svg>
+            </div>
+            <h3 class="guideline-item__title heading-md">Original Work</h3>
+            <p class="guideline-item__text body-sm">Your creations should be original designs that reflect your unique artistic vision.</p>
+          </div>
+          
+          <div class="guideline-item">
+            <div class="guideline-item__icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 16c0 6.6 5.4 12 12 12s12-5.4 12-12S22.6 4 16 4"/>
+                <path d="M16 8v8l5 3"/>
+              </svg>
+            </div>
+            <h3 class="guideline-item__title heading-md">Consistent Supply</h3>
+            <p class="guideline-item__text body-sm">Ability to maintain a reliable inventory of your work for our customers.</p>
+          </div>
+          
+          <div class="guideline-item">
+            <div class="guideline-item__icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 4v24M4 16h24"/>
+                <circle cx="16" cy="16" r="10"/>
+              </svg>
+            </div>
+            <h3 class="guideline-item__title heading-md">Local Artist</h3>
+            <p class="guideline-item__text body-sm">Must be a local artist from the Charlotte, NC area or surrounding regions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Submission Form -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="form-section animate-on-scroll">
+        <h2 class="heading-lg mb-lg text-center">Tell Us About Yourself</h2>
+        <p class="body-md text-center mb-2xl" style="color: var(--color-text-light);">Fill out the form below and we'll get back to you within 5-7 business days.</p>
+        
+        <form class="submission-form" id="submission-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" class="input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" class="input" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address *</label>
+              <input type="email" id="email" name="email" class="input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="input">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="medium">Primary Medium / Category *</label>
+            <select id="medium" name="medium" class="input" required>
+              <option value="">Select a category...</option>
+              <option value="jewelry">Jewelry</option>
+              <option value="pottery">Pottery & Ceramics</option>
+              <option value="paintings">Paintings & Art</option>
+              <option value="houseware">Houseware (Candles, Soaps, etc.)</option>
+              <option value="textiles">Textiles & Fiber Art</option>
+              <option value="prints">Prints & Cards</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="portfolio">Portfolio / Website URL</label>
+            <input type="url" id="portfolio" name="portfolio" class="input" placeholder="https://your-website.com">
+            <p class="form-help">Share your website, Etsy shop, or Instagram page</p>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="description">Tell Us About Your Work *</label>
+            <textarea id="description" name="description" class="input" rows="5" required placeholder="Describe your artistic style, materials you use, and what makes your work unique..."></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="images">Sample Images</label>
+            <div class="file-upload">
+              <input type="file" id="images" name="images" class="file-upload__input" accept="image/*" multiple>
+              <div class="file-upload__dropzone">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20 8v24M8 20h24"/>
+                  <rect x="4" y="4" width="32" height="32" rx="4"/>
+                </svg>
+                <p class="file-upload__text body-md">Drag & drop images here or <span class="file-upload__link">browse</span></p>
+                <p class="file-upload__hint body-sm">Upload 3-5 images of your work (JPG, PNG)</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="availability">Availability</label>
+            <select id="availability" name="availability" class="input">
+              <option value="">Select availability...</option>
+              <option value="fulltime">Full-time artist</option>
+              <option value="parttime">Part-time / Side business</option>
+              <option value="seasonal">Seasonal / Occasional</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="hear">How did you hear about Ruby's Gift?</label>
+            <input type="text" id="hear" name="hear" class="input" placeholder="Word of mouth, social media, visited the store...">
+          </div>
+          
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" name="agree" required>
+              <span class="checkbox-label__text body-sm">I understand that submission does not guarantee acceptance, and I agree to the terms of consignment if accepted.</span>
+            </label>
+          </div>
+          
+          <div class="text-center mt-xl">
+            <button type="submit" class="btn btn--primary btn--lg">Submit Application</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section" style="background: var(--color-linen);">
+    <div class="container container--narrow">
+      <h2 class="heading-lg mb-2xl text-center animate-on-scroll">Frequently Asked Questions</h2>
+      
+      <div class="faq-list animate-on-scroll">
+        <div class="faq-item">
+          <h3 class="faq-item__question heading-md">What is the consignment split?</h3>
+          <p class="faq-item__answer body-md">We offer a competitive consignment split that supports our artists while maintaining sustainable operations. Details are discussed during the acceptance process.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-item__question heading-md">How long does the review process take?</h3>
+          <p class="faq-item__answer body-md">We review submissions weekly and typically respond within 5-7 business days. During busy seasons, it may take up to 2 weeks.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-item__question heading-md">What if I don't have a website or portfolio?</h3>
+          <p class="faq-item__answer body-md">That's okay! You can share images of your work directly through the form. We care about the quality and uniqueness of your creations.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-item__question heading-md">Can I sell in other shops too?</h3>
+          <p class="faq-item__answer body-md">Absolutely! We don't require exclusivity. Many of our artists sell at multiple venues and online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="section">
+    <div class="container text-center">
+      <p class="body-lg mb-lg" style="color: var(--color-text-light);">Have questions before submitting?</p>
+      <a href="mailto:hello@rubysgift.com" class="btn btn--outline">Contact Us</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo"><span class="footer__logo-text">Ruby's Gift</span><span class="footer__logo-tagline">Local Art & Gifts</span></a>
+            <p class="footer__description body-sm">A curated collection of handcrafted treasures from over 100 local artists in Charlotte, NC.</p>
+            <div class="footer__social">
+              <a href="https://instagram.com/rubysgift" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1.5" fill="currentColor"/></svg></a>
+              <a href="https://facebook.com/rubysgift" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            </div>
+          </div>
+          <div class="footer__nav">
+            <h4 class="footer__nav-title heading-sm">Shop</h4>
+            <ul class="footer__nav-list">
+              <li><a href="houseware.html">Houseware</a></li>
+              <li><a href="art-paintings.html">Art & Paintings</a></li>
+              <li><a href="jewelry.html">Jewelry</a></li>
+              <li><a href="pottery-ceramics.html">Pottery & Ceramics</a></li>
+              <li><a href="knick-knacks.html">Knick Knacks & Gifts</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav">
+            <h4 class="footer__nav-title heading-sm">About</h4>
+            <ul class="footer__nav-list">
+              <li><a href="about.html">Our Story</a></li>
+              <li><a href="artists.html">Artists</a></li>
+              <li><a href="submit.html">Submit Your Art</a></li>
+            </ul>
+          </div>
+          <div class="footer__contact">
+            <h4 class="footer__nav-title heading-sm">Visit Us</h4>
+            <address class="footer__address body-sm"><p>Between Elizabeth & Plaza Midwood<br>Charlotte, NC</p><p class="mt-md"><a href="mailto:hello@rubysgift.com">hello@rubysgift.com</a></p></address>
+            <a href="https://rubysgiftandart.com" target="_blank" class="btn btn--outline btn--sm mt-md">Shop Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container"><p class="footer__copyright body-sm">© 2024 Ruby's Gift. All rights reserved. Made with <span class="color-amber">♥</span> in Charlotte, NC.</p></div></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <style>
+    /* Submission Page Specific Styles */
+    .guidelines-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-xl);
+    }
+    
+    .guideline-item {
+      text-align: center;
+      padding: var(--space-xl);
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+    }
+    
+    .guideline-item__icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto var(--space-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-amber);
+    }
+    
+    .guideline-item__title {
+      margin-bottom: var(--space-sm);
+    }
+    
+    .guideline-item__text {
+      color: var(--color-text-light);
+    }
+    
+    @media (max-width: 600px) {
+      .guidelines-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    .file-upload {
+      position: relative;
+    }
+    
+    .file-upload__input {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+      z-index: 2;
+    }
+    
+    .file-upload__dropzone {
+      border: 2px dashed var(--color-border-strong);
+      padding: var(--space-3xl);
+      text-align: center;
+      transition: all var(--duration-fast) var(--ease-out);
+    }
+    
+    .file-upload__dropzone:hover,
+    .file-upload__input:focus + .file-upload__dropzone {
+      border-color: var(--color-amber);
+      background: rgba(196, 149, 106, 0.05);
+    }
+    
+    .file-upload__text {
+      margin: var(--space-md) 0 var(--space-xs);
+    }
+    
+    .file-upload__link {
+      color: var(--color-amber);
+      text-decoration: underline;
+    }
+    
+    .file-upload__hint {
+      color: var(--color-text-muted);
+    }
+    
+    .checkbox-label {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      cursor: pointer;
+    }
+    
+    .checkbox-label input[type="checkbox"] {
+      margin-top: 4px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--color-amber);
+    }
+    
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    
+    .faq-item {
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      padding: var(--space-xl);
+    }
+    
+    .faq-item__question {
+      margin-bottom: var(--space-sm);
+    }
+    
+    .faq-item__answer {
+      color: var(--color-text-light);
+    }
+    
+    .btn--lg {
+      padding: var(--space-lg) var(--space-3xl);
+      font-size: var(--text-base);
+    }
+  </style>
+</body>
+</html>
+</task_progress>
+</write_to_file>

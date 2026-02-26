@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the local artists behind Ruby's Gift — Over 100 talented creators from Charlotte, NC sharing their handcrafted art.">
+  <title>Artists | Ruby's Gift — Local Art & Gifts</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo"><span class="nav__logo-text">Ruby's Gift</span><span class="nav__logo-tagline">Local Art & Gifts</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--dropdown">
+            <a href="#" class="nav__link">Shop <svg class="nav__arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="houseware.html" class="nav__dropdown-link">Houseware</a>
+              <a href="art-paintings.html" class="nav__dropdown-link">Art & Paintings</a>
+              <a href="jewelry.html" class="nav__dropdown-link">Jewelry</a>
+              <a href="pottery-ceramics.html" class="nav__dropdown-link">Pottery & Ceramics</a>
+              <a href="knick-knacks.html" class="nav__dropdown-link">Knick Knacks & Gifts</a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="artists.html" class="nav__link">Artists</a></li>
+          <li class="nav__item"><a href="submit.html" class="nav__link">Submit Your Art</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">Our Story</a></li>
+        </ul>
+        <div class="nav__cta"><a href="https://rubysgiftandart.com" target="_blank" class="btn btn--primary">Shop Online</a></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="page-header__label label">Our Community</span>
+      <h1 class="page-header__title display-lg">Meet Our Artists</h1>
+      <p class="page-header__description body-md">Over 100 talented local creators bring their unique vision and craft to Ruby's Gift. Discover the stories behind the art.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+        <span class="filter-bar__label">Filter by medium:</span>
+        <div class="filter-bar__buttons">
+          <button class="filter-btn active" data-filter="all">All Artists</button>
+          <button class="filter-btn" data-filter="paintings">Paintings</button>
+          <button class="filter-btn" data-filter="pottery">Pottery</button>
+          <button class="filter-btn" data-filter="jewelry">Jewelry</button>
+          <button class="filter-btn" data-filter="houseware">Houseware</button>
+          <button class="filter-btn" data-filter="cards">Cards & Prints</button>
+        </div>
+      </div>
+
+      <!-- Artists Grid -->
+      <div class="artist-grid">
+        <!-- Artist 1 -->
+        <div class="artist-detail-card animate-on-scroll" data-category="paintings">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Herb Dickenson</h3>
+              <p class="artist-detail-card__medium">Paintings & Landscapes</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Paintings</span>
+            <span class="artist-detail-card__category">Landscapes</span>
+          </div>
+        </div>
+
+        <!-- Artist 2 -->
+        <div class="artist-detail-card animate-on-scroll delay-1" data-category="paintings">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Nathaniel Gales</h3>
+              <p class="artist-detail-card__medium">Abstract Art</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Paintings</span>
+            <span class="artist-detail-card__category">Abstract</span>
+          </div>
+        </div>
+
+        <!-- Artist 3 -->
+        <div class="artist-detail-card animate-on-scroll delay-2" data-category="paintings">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#8B6F4E" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C9A99A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Vivian Coleman</h3>
+              <p class="artist-detail-card__medium">Watercolors & Notecards</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Paintings</span>
+            <span class="artist-detail-card__category">Cards</span>
+          </div>
+        </div>
+
+        <!-- Artist 4 -->
+        <div class="artist-detail-card animate-on-scroll delay-3" data-category="paintings">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#9BA88C" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Claire Hermann</h3>
+              <p class="artist-detail-card__medium">Art Prints</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Paintings</span>
+            <span class="artist-detail-card__category">Cards</span>
+          </div>
+        </div>
+
+        <!-- Artist 5 -->
+        <div class="artist-detail-card animate-on-scroll delay-4" data-category="paintings cards">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#8B6F4E" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Scott Partridge</h3>
+              <p class="artist-detail-card__medium">Animal Art & Cards</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Paintings</span>
+            <span class="artist-detail-card__category">Cards</span>
+          </div>
+        </div>
+
+        <!-- Artist 6 -->
+        <div class="artist-detail-card animate-on-scroll delay-5" data-category="paintings">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#9BA88C" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Evan Plante</h3>
+              <p class="artist-detail-card__medium">Landscape Prints</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Paintings</span>
+            <span class="artist-detail-card__category">Cards</span>
+          </div>
+        </div>
+
+        <!-- Artist 7 -->
+        <div class="artist-detail-card animate-on-scroll" data-category="pottery">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#8B6F4E" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">David Matthews</h3>
+              <p class="artist-detail-card__medium">Pottery & Ceramics</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Pottery</span>
+            <span class="artist-detail-card__category">Sculpture</span>
+          </div>
+        </div>
+
+        <!-- Artist 8 -->
+        <div class="artist-detail-card animate-on-scroll delay-1" data-category="pottery">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#8B6F4E" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Jim Hanley</h3>
+              <p class="artist-detail-card__medium">Pottery & Bowls</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Pottery</span>
+          </div>
+        </div>
+
+        <!-- Artist 9 -->
+        <div class="artist-detail-card animate-on-scroll delay-2" data-category="pottery">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Eunice Calderon</h3>
+              <p class="artist-detail-card__medium">Ceramics & Platters</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Pottery</span>
+          </div>
+        </div>
+
+        <!-- Artist 10 -->
+        <div class="artist-detail-card animate-on-scroll delay-3" data-category="pottery">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C9A99A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#9BA88C" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Regine Bechtler</h3>
+              <p class="artist-detail-card__medium">Raku Pottery</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Pottery</span>
+            <span class="artist-detail-card__category">Sculpture</span>
+          </div>
+        </div>
+
+        <!-- Artist 11 -->
+        <div class="artist-detail-card animate-on-scroll delay-4" data-category="pottery">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#8B6F4E" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Camryn Broughton</h3>
+              <p class="artist-detail-card__medium">Ceramics & Jewelry</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Pottery</span>
+            <span class="artist-detail-card__category">Jewelry</span>
+          </div>
+        </div>
+
+        <!-- Artist 12 -->
+        <div class="artist-detail-card animate-on-scroll delay-5" data-category="jewelry">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#8B6F4E" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Patricia</h3>
+              <p class="artist-detail-card__medium">Jewelry & Candles</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Jewelry</span>
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+
+        <!-- Artist 13 -->
+        <div class="artist-detail-card animate-on-scroll" data-category="jewelry">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Susan J</h3>
+              <p class="artist-detail-card__medium">Crystal Bracelets</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Jewelry</span>
+          </div>
+        </div>
+
+        <!-- Artist 14 -->
+        <div class="artist-detail-card animate-on-scroll delay-1" data-category="jewelry">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#9BA88C" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Berhan BN</h3>
+              <p class="artist-detail-card__medium">Beaded Jewelry</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Jewelry</span>
+          </div>
+        </div>
+
+        <!-- Artist 15 -->
+        <div class="artist-detail-card animate-on-scroll delay-2" data-category="jewelry">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#8B6F4E" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Ruby Crystals</h3>
+              <p class="artist-detail-card__medium">Crystal Jewelry</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Jewelry</span>
+          </div>
+        </div>
+
+        <!-- Artist 16 -->
+        <div class="artist-detail-card animate-on-scroll delay-3" data-category="jewelry">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C9A99A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Joelle Broughton</h3>
+              <p class="artist-detail-card__medium">Handcrafted Jewelry</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Jewelry</span>
+          </div>
+        </div>
+
+        <!-- Artist 17 -->
+        <div class="artist-detail-card animate-on-scroll delay-4" data-category="houseware">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#8B6F4E" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#9BA88C" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Diana Pike</h3>
+              <p class="artist-detail-card__medium">Candles & Bath Products</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+
+        <!-- Artist 18 -->
+        <div class="artist-detail-card animate-on-scroll delay-5" data-category="houseware">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Kelly Soaps</h3>
+              <p class="artist-detail-card__medium">Artisan Soaps</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+
+        <!-- Artist 19 -->
+        <div class="artist-detail-card animate-on-scroll" data-category="houseware">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#8B6F4E" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Shannon Hilliard</h3>
+              <p class="artist-detail-card__medium">Bath Salts & Body Care</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+
+        <!-- Artist 20 -->
+        <div class="artist-detail-card animate-on-scroll delay-1" data-category="houseware">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#9BA88C" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Appalachian Goat Milk</h3>
+              <p class="artist-detail-card__medium">Goat Milk Products</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+
+        <!-- Artist 21 -->
+        <div class="artist-detail-card animate-on-scroll delay-2" data-category="cards">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C9A99A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Anna</h3>
+              <p class="artist-detail-card__medium">Dolls & Ornaments</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Cards</span>
+            <span class="artist-detail-card__category">Gifts</span>
+          </div>
+        </div>
+
+        <!-- Artist 22 -->
+        <div class="artist-detail-card animate-on-scroll delay-3" data-category="cards">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#8B6F4E" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Deona Fish</h3>
+              <p class="artist-detail-card__medium">Fun Prints</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Cards</span>
+          </div>
+        </div>
+
+        <!-- Artist 23 -->
+        <div class="artist-detail-card animate-on-scroll delay-4" data-category="houseware">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#D4A574" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#9BA88C" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">Liz Labunski</h3>
+              <p class="artist-detail-card__medium">Baked Goods & Chocolate</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+
+        <!-- Artist 24 -->
+        <div class="artist-detail-card animate-on-scroll delay-5" data-category="houseware">
+          <div class="artist-detail-card__header">
+            <div class="artist-detail-card__avatar">
+              <svg class="artist-detail-card__avatar-placeholder" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="80" height="80" fill="#F0EAE0"/>
+                <circle cx="40" cy="30" r="15" fill="#C4956A" opacity="0.4"/>
+                <path d="M20 70 Q40 50 60 70" fill="#8B6F4E" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="artist-detail-card__info">
+              <h3 class="artist-detail-card__name">JuliArt Creations</h3>
+              <p class="artist-detail-card__medium">Artisan Chocolate</p>
+            </div>
+          </div>
+          <div class="artist-detail-card__categories">
+            <span class="artist-detail-card__category">Houseware</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="text-center mt-3xl animate-on-scroll">
+        <p class="body-lg mb-lg" style="color: var(--color-text-light);">Are you a local artist? Join our community!</p>
+        <a href="submit.html" class="btn btn--primary">Submit Your Art</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo"><span class="footer__logo-text">Ruby's Gift</span><span class="footer__logo-tagline">Local Art & Gifts</span></a>
+            <p class="footer__description body-sm">A curated collection of handcrafted treasures from over 100 local artists in Charlotte, NC.</p>
+            <div class="footer__social">
+              <a href="https://instagram.com/rubysgift" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1.5" fill="currentColor"/></svg></a>
+              <a href="https://facebook.com/rubysgift" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            </div>
+          </div>
+          <div class="footer__nav">
+            <h4 class="footer__nav-title heading-sm">Shop</h4>
+            <ul class="footer__nav-list">
+              <li><a href="houseware.html">Houseware</a></li>
+              <li><a href="art-paintings.html">Art & Paintings</a></li>
+              <li><a href="jewelry.html">Jewelry</a></li>
+              <li><a href="pottery-ceramics.html">Pottery & Ceramics</a></li>
+              <li><a href="knick-knacks.html">Knick Knacks & Gifts</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav">
+            <h4 class="footer__nav-title heading-sm">About</h4>
+            <ul class="footer__nav-list">
+              <li><a href="about.html">Our Story</a></li>
+              <li><a href="artists.html">Artists</a></li>
+              <li><a href="submit.html">Submit Your Art</a></li>
+            </ul>
+          </div>
+          <div class="footer__contact">
+            <h4 class="footer__nav-title heading-sm">Visit Us</h4>
+            <address class="footer__address body-sm"><p>Between Elizabeth & Plaza Midwood<br>Charlotte, NC</p><p class="mt-md"><a href="mailto:hello@rubysgift.com">hello@rubysgift.com</a></p></address>
+            <a href="https://rubysgiftandart.com" target="_blank" class="btn btn--outline btn--sm mt-md">Shop Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container"><p class="footer__copyright body-sm">© 2024 Ruby's Gift. All rights reserved. Made with <span class="color-amber">♥</span> in Charlotte, NC.</p></div></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize filters on page load
+    document.addEventListener('DOMContentLoaded', initFilters);
+  </script>
+</body>
+</html>
+</task_progress>
+</write_to_file>

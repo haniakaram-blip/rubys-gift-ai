@@ -1,0 +1,114 @@
+<footer class="footer">
+  <div class="footer__top">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="/" class="footer__logo">
+            <span class="footer__logo-text">{{ shop.name }}</span>
+            <span class="footer__logo-tagline">Local Art & Gifts</span>
+          </a>
+          <p class="footer__description body-sm">{{ section.settings.description }}</p>
+          <div class="footer__social">
+            {% if section.settings.social_instagram != blank %}
+              <a href="{{ section.settings.social_instagram }}" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+              </a>
+            {% endif %}
+            {% if section.settings.social_facebook != blank %}
+              <a href="{{ section.settings.social_facebook }}" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                </svg>
+              </a>
+            {% endif %}
+          </div>
+        </div>
+        
+        <div class="footer__nav">
+          <h4 class="footer__nav-title heading-sm">Shop</h4>
+          <ul class="footer__nav-list">
+            {% for link in linklists[section.settings.shop_menu].links %}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        
+        <div class="footer__nav">
+          <h4 class="footer__nav-title heading-sm">About</h4>
+          <ul class="footer__nav-list">
+            {% for link in linklists[section.settings.about_menu].links %}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        
+        <div class="footer__contact">
+          <h4 class="footer__nav-title heading-sm">Visit Us</h4>
+          <address class="footer__address body-sm">
+            <p>{{ section.settings.address | newline_to_br }}</p>
+            <p class="mt-md"><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p>
+          </address>
+          <a href="/cart" class="btn btn--outline btn--sm mt-md">Shop Online</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer__bottom">
+    <div class="container">
+      <p class="footer__copyright body-sm">© {{ 'now' | date: '%Y' }} {{ shop.name }}. All rights reserved. Made with <span class="color-amber">♥</span> in Charlotte, NC.</p>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "A curated collection of handcrafted treasures from over 100 local artists in Charlotte, NC."
+    },
+    {
+      "type": "url",
+      "id": "social_instagram",
+      "label": "Instagram URL"
+    },
+    {
+      "type": "url",
+      "id": "social_facebook",
+      "label": "Facebook URL"
+    },
+    {
+      "type": "link_list",
+      "id": "shop_menu",
+      "label": "Shop Menu",
+      "default": "footer"
+    },
+    {
+      "type": "link_list",
+      "id": "about_menu",
+      "label": "About Menu",
+      "default": "footer"
+    },
+    {
+      "type": "textarea",
+      "id": "address",
+      "label": "Address",
+      "default": "Between Elizabeth & Plaza Midwood\nCharlotte, NC"
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "label": "Email",
+      "default": "hello@rubysgift.com"
+    }
+  ]
+}
+{% endschema %}

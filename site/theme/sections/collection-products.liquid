@@ -1,0 +1,43 @@
+<section class="section">
+  <div class="container">
+    <div class="product-grid">
+      {% for product in collection.products %}
+        <a href="{{ product.url }}" class="product-card">
+          <div class="product-card__image">
+            {% if product.featured_image %}
+              <img src="{{ product.featured_image | img_url: '400x400' }}" alt="{{ product.featured_image.alt | escape }}">
+            {% else %}
+              <div class="product-card__placeholder">
+                <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="300" height="300" fill="#F5F0E8"/>
+                  <circle cx="150" cy="150" r="50" stroke="#C4956A" stroke-width="1" opacity="0.4"/>
+                </svg>
+              </div>
+            {% endif %}
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__vendor">{{ product.vendor }}</span>
+            <h3 class="product-card__title">{{ product.title }}</h3>
+            <span class="product-card__price">{{ product.price | money }}</span>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+    
+    {% if collection.products.size == 0 %}
+      <p class="text-center body-lg" style="color: var(--color-text-light);">No products found in this collection.</p>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Collection Products",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Collection Products"
+    }
+  ]
+}
+{% endschema %}

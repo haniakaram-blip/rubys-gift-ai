@@ -1,0 +1,21 @@
+<header class="page-header">
+  <div class="container">
+    <span class="page-header__label label">Our Collections</span>
+    <h1 class="page-header__title display-lg">{{ collection.title }}</h1>
+    {% if collection.description != blank %}
+      <p class="page-header__description body-md">{{ collection.description }}</p>
+    {% endif %}
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Collection Header",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Collection Header"
+    }
+  ]
+}
+{% endschema %}

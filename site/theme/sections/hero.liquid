@@ -1,0 +1,63 @@
+<section class="hero">
+  <div class="hero__bg">
+    <div class="hero__pattern"></div>
+  </div>
+  
+  <div class="hero__content container">
+    <div class="hero__text">
+      <span class="hero__label label">Charlotte, NC • Est. 2019</span>
+      <h1 class="hero__title display-hero">
+        Where <em class="accent-text">Local Art</em><br>
+        Meets Heart
+      </h1>
+      <p class="hero__description body-lg">
+        A curated collection from over 100 local artists, each piece telling a story of creativity, craftsmanship, and community.
+      </p>
+      <div class="hero__actions">
+        <a href="/collections" class="btn btn--primary">Explore Collections</a>
+        <a href="/pages/submit" class="btn btn--outline">Become an Artist</a>
+      </div>
+    </div>
+    
+    <div class="hero__visual">
+      <div class="hero__image-frame">
+        {% if section.settings.image %}
+          <img src="{{ section.settings.image | img_url: '600x750' }}" alt="{{ section.settings.image.alt }}" class="hero__image">
+        {% else %}
+          <div class="hero__image-placeholder">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="500" fill="#F0EAE0"/>
+              <circle cx="200" cy="200" r="80" stroke="#C4956A" stroke-width="1" opacity="0.5"/>
+              <circle cx="200" cy="200" r="120" stroke="#C4956A" stroke-width="0.5" opacity="0.3"/>
+              <text x="200" y="400" text-anchor="middle" fill="#8B6F4E" font-family="Cormorant Garamond" font-size="18" opacity="0.6">Local Art</text>
+            </svg>
+          </div>
+        {% endif %}
+        <div class="hero__image-ornament"></div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="hero__scroll">
+    <span class="hero__scroll-text">Scroll to discover</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Hero Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero"
+    }
+  ]
+}
+{% endschema %}

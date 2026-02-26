@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop original art and paintings at Ruby's Gift — watercolors, abstracts, landscapes, prints, and wall art from local Charlotte artists.">
+  <title>Art & Paintings | Ruby's Gift — Local Art & Gifts</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-text">Ruby's Gift</span>
+        <span class="nav__logo-tagline">Local Art & Gifts</span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--dropdown">
+            <a href="#" class="nav__link">Shop <svg class="nav__arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="houseware.html" class="nav__dropdown-link">Houseware</a>
+              <a href="art-paintings.html" class="nav__dropdown-link">Art & Paintings</a>
+              <a href="jewelry.html" class="nav__dropdown-link">Jewelry</a>
+              <a href="pottery-ceramics.html" class="nav__dropdown-link">Pottery & Ceramics</a>
+              <a href="knick-knacks.html" class="nav__dropdown-link">Knick Knacks & Gifts</a>
+            </div>
+          </li>
+          <li class="nav__item"><a href="artists.html" class="nav__link">Artists</a></li>
+          <li class="nav__item"><a href="submit.html" class="nav__link">Submit Your Art</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">Our Story</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a href="https://rubysgiftandart.com" target="_blank" class="btn btn--primary">Shop Online</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <span class="page-header__label label">Our Collections</span>
+      <h1 class="page-header__title display-lg">Art & Paintings</h1>
+      <p class="page-header__description body-md">Original watercolors, abstract pieces, serene landscapes, and beautiful prints to transform your walls into a gallery of local artistry.</p>
+    </div>
+  </header>
+
+  <!-- Products Section -->
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <span class="filter-bar__label">Filter by:</span>
+        <div class="filter-bar__buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="original">Originals</button>
+          <button class="filter-btn" data-filter="print">Prints</button>
+          <button class="filter-btn" data-filter="landscape">Landscapes</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <a href="https://rubysgiftandart.com" target="_blank" class="product-card animate-on-scroll" data-category="original landscape">
+          <div class="product-card__image">
+            <div class="product-card__placeholder">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="300" fill="#F5F0E8"/>
+                <rect x="40" y="40" width="220" height="180" stroke="#C4956A" stroke-width="2" fill="none"/>
+                <circle cx="100" cy="100" r="25" fill="#D4A574" opacity="0.5"/>
+                <path d="M60 180 Q150 120 240 180" fill="#9BA88C" opacity="0.4"/>
+              </svg>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__artist">Herb Dickenson</span>
+            <h3 class="product-card__title">Mountain Landscape</h3>
+            <span class="product-card__price">$350</span>
+          </div>
+        </a>
+
+        <!-- Product 2 -->
+        <a href="https://rubysgiftandart.com" target="_blank" class="product-card animate-on-scroll delay-1" data-category="original">
+          <div class="product-card__image">
+            <div class="product-card__placeholder">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="300" fill="#F5F0E8"/>
+                <rect x="40" y="40" width="220" height="180" stroke="#8B6F4E" stroke-width="1" fill="none"/>
+                <circle cx="150" cy="130" r="40" fill="#C4956A" opacity="0.3"/>
+                <rect x="80" y="150" width="60" height="40" fill="#D4A574" opacity="0.4"/>
+              </svg>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__artist">Nathaniel Gales</span>
+            <h3 class="product-card__title">Abstract Composition</h3>
+            <span class="product-card__price">$280</span>
+          </div>
+        </a>
+
+        <!-- Product 3 -->
+        <a href="https://rubysgiftandart.com" target="_blank" class="product-card animate-on-scroll delay-2" data-category="original">
+          <div class="product-card__image">
+            <div class="product-card__placeholder">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="300" fill="#F5F0E8"/>
+                <rect x="40" y="40" width="220" height="180" stroke="#C4956A" stroke-width="1" fill="none"/>
+                <ellipse cx="150" cy="130" rx="60" ry="40" fill="#C9A99A" opacity="0.4"/>
+                <path d="M100 160 Q150 100 200 160" stroke="#8B6F4E" stroke-width="2" fill="none"/>
+              </svg>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__artist">Vivian Coleman</span>
+            <h3 class="product-card__title">Watercolor Florals</h3>
+            <span class="product-card__price">$185</span>
+          </div>
+        </a>
+
+        <!-- Product 4 -->
+        <a href="https://rubysgiftandart.com" target="_blank" class="product-card animate-on-scroll delay-3" data-category="print">
+          <div class="product-card__image">
+            <div class="product-card__placeholder">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="300" fill="#F5F0E8"/>
+                <rect x="50" y="50" width="200" height="160" stroke="#D4A574" stroke-width="1" fill="none"/>
+                <path d="M100 140 L150 100 L200 140 L200 180 L100 180 Z" fill="#C4956A" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__artist">Claire Hermann</span>
+            <h3 class="product-card__title">Matted Print</h3>
+            <span class="product-card__price">$45</span>
+          </div>
+        </a>
+
+        <!-- Product 5 -->
+        <a href="https://rubysgiftandart.com" target="_blank" class="product-card animate-on-scroll delay-4" data-category="print landscape">
+          <div class="product-card__image">
+            <div class="product-card__placeholder">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="300" fill="#F5F0E8"/>
+                <rect x="50" y="50" width="200" height="160" stroke="#8B6F4E" stroke-width="1" fill="none"/>
+                <circle cx="120" cy="90" r="20" fill="#D4A574" opacity="0.4"/>
+                <path d="M70 170 Q150 130 230 170" fill="#9BA88C" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__artist">Evan Plante</span>
+            <h3 class="product-card__title">Landscape Print</h3>
+            <span class="product-card__price">$55</span>
+          </div>
+        </a>
+
+        <!-- Product 6 -->
+        <a href="https://rubysgiftandart.com" target="_blank" class="product-card animate-on-scroll delay-5" data-category="original">
+          <div class="product-card__image">
+            <div class="product-card__placeholder">
+              <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="300" height="300" fill="#F5F0E8"/>
+                <rect x="40" y="40" width="220" height="180" stroke="#C4956A" stroke-width="2" fill="none"/>
+                <circle cx="150" cy="130" r="50" stroke="#8B6F4E" stroke-width="1" fill="none"/>
+                <circle cx="150" cy="130" r="30" fill="#D4A574" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__artist">Scott Partridge</span>
+            <h3 class="product-card__title">Animal Portrait</h3>
+            <span class="product-card__price">$220</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="text-center mt-3xl">
+        <p class="body-md mb-lg" style="color: var(--color-text-light);">Discover more original artwork in our online store</p>
+        <a href="https://rubysgiftandart.com" target="_blank" class="btn btn--primary">Shop All Art</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo">
+              <span class="footer__logo-text">Ruby's Gift</span>
+              <span class="footer__logo-tagline">Local Art & Gifts</span>
+            </a>
+            <p class="footer__description body-sm">A curated collection of handcrafted treasures from over 100 local artists in Charlotte, NC.</p>
+            <div class="footer__social">
+              <a href="https://instagram.com/rubysgift" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                </svg>
+              </a>
+              <a href="https://facebook.com/rubysgift" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer__nav">
+            <h4 class="footer__nav-title heading-sm">Shop</h4>
+            <ul class="footer__nav-list">
+              <li><a href="houseware.html">Houseware</a></li>
+              <li><a href="art-paintings.html">Art & Paintings</a></li>
+              <li><a href="jewelry.html">Jewelry</a></li>
+              <li><a href="pottery-ceramics.html">Pottery & Ceramics</a></li>
+              <li><a href="knick-knacks.html">Knick Knacks & Gifts</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav">
+            <h4 class="footer__nav-title heading-sm">About</h4>
+            <ul class="footer__nav-list">
+              <li><a href="about.html">Our Story</a></li>
+              <li><a href="artists.html">Artists</a></li>
+              <li><a href="submit.html">Submit Your Art</a></li>
+            </ul>
+          </div>
+          <div class="footer__contact">
+            <h4 class="footer__nav-title heading-sm">Visit Us</h4>
+            <address class="footer__address body-sm">
+              <p>Between Elizabeth & Plaza Midwood<br>Charlotte, NC</p>
+              <p class="mt-md"><a href="mailto:hello@rubysgift.com">hello@rubysgift.com</a></p>
+            </address>
+            <a href="https://rubysgiftandart.com" target="_blank" class="btn btn--outline btn--sm mt-md">Shop Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="footer__copyright body-sm">© 2024 Ruby's Gift. All rights reserved. Made with <span class="color-amber">♥</span> in Charlotte, NC.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+</task_progress>
+</write_to_file>

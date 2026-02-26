@@ -1,0 +1,81 @@
+<section class="section">
+  <div class="container">
+    <div class="product-detail" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl);">
+      <div class="product-detail__images">
+        {% if product.featured_image %}
+          <img src="{{ product.featured_image | img_url: '800x800' }}" alt="{{ product.featured_image.alt | escape }}" style="width: 100%; border: 1px solid var(--color-border);">
+        {% endif %}
+        
+        {% if product.images.size > 1 %}
+          <div class="product-detail__thumbnails" style="display: flex; gap: var(--space-sm); margin-top: var(--space-md);">
+            {% for image in product.images %}
+              <img src="{{ image | img_url: '100x100' }}" alt="{{ image.alt | escape }}" style="width: 60px; height: 60px; object-fit: cover; border: 1px solid var(--color-border); cursor: pointer;">
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+      
+      <div class="product-detail__info">
+        <span class="product-detail__vendor label">{{ product.vendor }}</span>
+        <h1 class="product-detail__title display-lg">{{ product.title }}</h1>
+        <p class="product-detail__price heading-md" style="color: var(--color-amber); margin: var(--space-lg) 0;">{{ product.price | money }}</p>
+        
+        {% if product.description != blank %}
+          <div class="product-detail__description body-md" style="margin-bottom: var(--space-xl);">
+            {{ product.description }}
+          </div>
+        {% endif %}
+        
+        {% form 'product', product %}
+          <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+          
+          {% unless product.has_only_default_variant %}
+            {% for option in product.options_with_values %}
+              <div class="form-group">
+                <label class="form-label">{{ option.name }}</label>
+                <select name="options[{{ option.name }}]" class="input">
+                  {% for value in option.values %}
+                    <option value="{{ value }}" {% if option.selected_value == value %}selected{% endif %}>{{ value }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+            {% endfor %}
+          {% endunless %}
+          
+          <div class="form-group">
+            <label class="form-label">Quantity</label>
+            <input type="number" name="quantity" value="1" min="1" class="input" style="width: 100px;">
+          </div>
+          
+          <button type="submit" class="btn btn--primary" {% unless product.available %}disabled{% endunless %} style="width: 100%;">
+            {% if product.available %}
+              Add to Cart
+            {% else %}
+              Sold Out
+            {% endif %}
+          </button>
+        {% endform %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 768px) {
+    .product-detail {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Product",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Product"
+    }
+  ]
+}
+{% endschema %}
